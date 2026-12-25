@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#11121a">
+  <meta name="description" content="Storyra — Discover stories, explore new worlds and enjoy your personal audio library.">
+  <title>Storyra — Your world of stories</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <aside class="sidebar">
+    <a href="#" class="brand"><span class="brand-icon">S</span> storyra</a>
+
+    <div class="nav-label">DISCOVER</div>
+    <nav>
+      <a class="nav-item active" href="#home">⌂ <span>Home</span></a>
+      <a class="nav-item" href="#explore">◈ <span>Explore</span></a>
+      <a class="nav-item" href="#categories">▦ <span>Categories</span></a>
+    </nav>
+
+    <div class="nav-label">YOUR SPACE</div>
+    <nav>
+      <a class="nav-item" href="#library">♡ <span>My Library</span></a>
+      <a class="nav-item" href="#continue">◷ <span>Continue listening</span></a>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <div class="premium-card">
+        <span>✦ STORYRA PLUS</span>
+        <h3>Stories without limits.</h3>
+        <p>Discover your next favorite story.</p>
+        <button onclick="alert('Storyra Plus is coming soon!')">Explore Plus</button>
+      </div>
+      <div class="profile">
+        <div class="avatar">G</div>
+        <div><strong>Guest listener</strong><small>Welcome to Storyra</small></div>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main" id="home">
+    <header class="topbar">
+      <div class="mobile-brand">S <span>storyra</span></div>
+      <div class="search">
+        <span>⌕</span>
+        <input id="searchInput" type="search" placeholder="Search stories, authors, genres...">
+      </div>
+      <button class="user-button" onclick="alert('Accounts are coming soon!')">Sign in</button>
+    </header>
+
+    <section class="welcome">
+      <div>
+        <span class="eyebrow">YOUR NEXT JOURNEY BEGINS HERE</span>
+        <h1>Every story opens<br> <em>a new world.</em></h1>
+        <p>Find a quiet moment. Discover a different world.</p>
+        <a class="primary-button" href="#explore">Discover stories <span>→</span></a>
+      </div>
+      <div class="hero-art">
+        <div class="hero-glow"></div>
+        <div class="hero-book">
+          <span>STORYRA ORIGINAL</span>
+          <div class="book-symbol">✦</div>
+          <h2>Beyond<br>the Stars</h2>
+          <small>A WORLD OF POSSIBILITIES</small>
+        </div>
+        <div class="floating-note">✧ Your next favorite story awaits</div>
+      </div>
+    </section>
+
+    <section class="section" id="continue">
+      <div class="section-heading">
+        <div><span class="eyebrow">PICK UP WHERE YOU LEFT OFF</span><h2>Continue listening</h2></div>
+        <a href="#library">View library →</a>
+      </div>
+      <div class="continue-card">
+        <div class="mini-cover cover-one">THE<br>QUIET<br>HOURS</div>
+        <div class="continue-info">
+          <span>FEATURED STORY</span>
+          <h3>The Quiet Hours</h3>
+          <p>A little reminder to slow down and rediscover yourself.</p>
+          <div class="progress"><span></span></div>
+          <small>Sample preview · 0:00</small>
+        </div>
+        <button class="play-button" onclick="playStory('The Quiet Hours')">▶</button>
+      </div>
+    </section>
+
+    <section class="section" id="explore">
+      <div class="section-heading">
+        <div><span class="eyebrow">FIND YOUR NEXT ADVENTURE</span><h2>Explore stories</h2></div>
+        <a href="#categories">Explore all →</a>
+      </div>
+      <div class="story-grid" id="storyGrid">
+        <article class="story-card" data-search="the last kingdom fantasy adventure">
+          <div class="cover cover-two"><span>STORYRA COLLECTION</span><strong>The Last<br>Kingdom</strong><small>AN EPIC JOURNEY</small></div>
+          <h3>The Last Kingdom</h3><p>Fantasy · Adventure</p>
+          <button onclick="playStory('The Last Kingdom')">▶ Listen to preview</button>
+        </article>
+        <article class="story-card" data-search="letters to tomorrow romance fiction">
+          <div class="cover cover-three"><span>STORYRA COLLECTION</span><strong>Letters to<br>Tomorrow</strong><small>A STORY OF LOVE</small></div>
+          <h3>Letters to Tomorrow</h3><p>Romance · Fiction</p>
+          <button onclick="playStory('Letters to Tomorrow')">▶ Listen to preview</button>
+        </article>
+        <article class="story-card" data-search="the hidden truth mystery thriller">
+          <div class="cover cover-four"><span>STORYRA COLLECTION</span><strong>The Hidden<br>Truth</strong><small>NOTHING IS AS IT SEEMS</small></div>
+          <h3>The Hidden Truth</h3><p>Mystery · Thriller</p>
+          <button onclick="playStory('The Hidden Truth')">▶ Listen to preview</button>
+        </article>
+        <article class="story-card" data-search="a better you personal development">
+          <div class="cover cover-five"><span>STORYRA COLLECTION</span><strong>A Better<br>You</strong><small>GROW EVERY DAY</small></div>
+          <h3>A Better You</h3><p>Personal Growth</p>
+          <button onclick="playStory('A Better You')">▶ Listen to preview</button>
+        </article>
+      </div>
+      <p class="demo-note">The titles above are illustrative Storyra demo concepts, not available recordings.</p>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="section-heading"><div><span class="eyebrow">EXPLORE YOUR INTERESTS</span><h2>Browse categories</h2></div></div>
+      <div class="category-grid">
+        <button onclick="filterStories('fantasy')">✧ <span>Fantasy</span></button>
+        <button onclick="filterStories('romance')">♡ <span>Romance</span></button>
+        <button onclick="filterStories('mystery')">◉ <span>Mystery</span></button>
+        <button onclick="filterStories('personal development')">✦ <span>Personal Growth</span></button>
+      </div>
+    </section>
+
+    <section class="section" id="library">
+      <div class="section-heading"><div><span class="eyebrow">YOUR PERSONAL COLLECTION</span><h2>My Library</h2></div></div>
+      <div id="libraryContent" class="library-empty">♡<p>Your personal story collection will appear here.</p></div>
+    </section>
+
+    <footer>STORYRA © 2026 · YOUR WORLD OF STORIES.</footer>
+  </main>
+
+  <div class="player" id="player">
+    <div class="player-story"><div class="player-cover">S</div><div><strong id="playerTitle">Choose a story</strong><small>Storyra audio experience</small></div></div>
+    <div class="player-controls">
+      <button onclick="stopStory()">■</button>
+      <button class="main-play" onclick="togglePlayback()" id="playControl">▶</button>
+      <span id="playerStatus">Ready to listen</span>
+    </div>
+    <div class="player-volume">♫ <span>Preview player</span></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
